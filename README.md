@@ -38,7 +38,7 @@ campaign contributions and legislative voting behavior, supporting policy analys
 
 *Ongoing collaborative project.*
 
-### 2. The Era of Capital Kingdoms — Economic Data Visualization
+### 2. Economic Inequality in the States — Data Visualization
 
 **Data Visualization | University of Chicago | 2026**
 
@@ -49,12 +49,21 @@ Exploring how visual representations can communicate economic inequality and mak
 - Exploring an interactive concept, *If the U.S. Had 100 Coins*, to represent wealth distribution through 100 visual units.
 
 **Focus:** Data visualization, economic inequality, interactive storytelling
+<br>
+<br>
+
+**The Era of Capital Kindoms (Static Visualization)**
 
 **Repository:** [The Era of Capital Kindoms](https://github.com/seiyamatsumoto13/data_viz_static)
 
 ![final poster](https://github.com/seiyamatsumoto13/data_viz_static/blob/main/static-viz/final.png)
+<br>
+<br>
+**If America had 1000 coins (Interactive Visualization)**
 
-*Interactive project in development.*
+**Repository:** [If America had 1000 coins](https://github.com/seiyamatsumoto13/data_viz_interactive)
+
+![final visual](https://github.com/seiyamatsumoto13/data_viz_interactive/blob/main/images/screenshot.png)
 
 ### 3. Social Unrest Prediction in Africa
 
