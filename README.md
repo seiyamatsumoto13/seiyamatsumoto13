@@ -56,7 +56,7 @@ Exploring how visual representations can communicate economic inequality and mak
 
 **Repository:** [The Era of Capital Kindoms](https://github.com/seiyamatsumoto13/data_viz_static)
 
-![final poster](https://github.com/seiyamatsumoto13/data_viz_static/blob/main/static-viz/final.png)
+![final poster](https://github.com/seiyamatsumoto13/data_viz_static/blob/main/static-viz/final_w.png)
 <br>
 <br>
 **If America had 1000 coins (Interactive Visualization)**
