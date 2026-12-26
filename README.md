@@ -24,7 +24,7 @@ My interests include data engineering, predictive modeling, applied AI, and evid
 
 ### 1. Climate Cabinet — Clean-Energy Legislative Analysis
 
-**Data Science Clinic | University of Chicago | 2026–Present**
+**Data Science Clinic | University of Chicago | 2026**
 
 Collaborating with Climate Cabinet in a four-member team to investigate relationships between political contributions, legislative voting, and clean-energy policy in Minnesota.
 
